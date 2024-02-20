@@ -1,1 +1,1 @@
-Lock priviliges to edit _footer in wiki. Greetings from Poland :D
+Lock priviliges to edit wiki. Greetings from Poland :D
